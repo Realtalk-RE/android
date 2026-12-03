@@ -1,0 +1,4 @@
+.gradle
+build/*
+design/build/*
+app/build/*
