@@ -1,1 +1,1 @@
-../../../../../../../../../../systems/design/components/TownWidget/TownWidget.kt
+../../../../../../../../systems/design/components/TownWidget/TownWidget.kt

@@ -1,1 +1,1 @@
-../../../../../../../../../../systems/design/components/VideoPlayer/VideoCard.kt
+../../../../../../../../systems/design/components/VideoPlayer/VideoCard.kt

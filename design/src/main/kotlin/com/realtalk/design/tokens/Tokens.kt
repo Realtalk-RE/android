@@ -1,1 +1,1 @@
-../../../../../../../../../../systems/design/tokens/android/Tokens.kt
+../../../../../../../../systems/design/tokens/android/Tokens.kt

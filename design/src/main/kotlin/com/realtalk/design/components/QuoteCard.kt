@@ -1,1 +1,1 @@
-../../../../../../../../../../systems/design/components/QuoteCard/QuoteCard.kt
+../../../../../../../../systems/design/components/QuoteCard/QuoteCard.kt

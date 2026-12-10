@@ -1,1 +1,1 @@
-../../../../../../../../../../systems/design/components/NewsMenu/NewsMenu.kt
+../../../../../../../../systems/design/components/NewsMenu/NewsMenu.kt

@@ -1,1 +1,1 @@
-../../../../../../../../../../systems/design/components/ArticleCard/ArticleCard.kt
+../../../../../../../../systems/design/components/ArticleCard/ArticleCard.kt

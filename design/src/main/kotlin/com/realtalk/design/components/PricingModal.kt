@@ -1,1 +1,1 @@
-../../../../../../../../../../systems/design/components/PricingModal/PricingModal.kt
+../../../../../../../../systems/design/components/PricingModal/PricingModal.kt

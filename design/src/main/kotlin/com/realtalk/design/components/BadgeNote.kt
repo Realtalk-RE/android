@@ -1,1 +1,1 @@
-../../../../../../../../../../systems/design/components/Badge/BadgeNote.kt
+../../../../../../../../systems/design/components/Badge/BadgeNote.kt

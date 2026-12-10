@@ -1,1 +1,1 @@
-../../../../../../../../../../systems/design/components/FigureList/FigureList.kt
+../../../../../../../../systems/design/components/FigureList/FigureList.kt

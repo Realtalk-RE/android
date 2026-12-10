@@ -1,1 +1,1 @@
-../../../../../../../../../../systems/design/components/SpacesRoom/SpacesChat.kt
+../../../../../../../../systems/design/components/SpacesRoom/SpacesChat.kt

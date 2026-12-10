@@ -1,1 +1,1 @@
-../../../../../../../../../../systems/design/components/FollowRow/FollowRow.kt
+../../../../../../../../systems/design/components/FollowRow/FollowRow.kt

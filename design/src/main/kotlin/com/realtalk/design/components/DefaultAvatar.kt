@@ -1,1 +1,1 @@
-../../../../../../../../../../systems/design/components/Avatar/DefaultAvatar.kt
+../../../../../../../../systems/design/components/Avatar/DefaultAvatar.kt

@@ -1,1 +1,1 @@
-../../../../../../../../../../systems/design/components/SectionHead/SectionHead.kt
+../../../../../../../../systems/design/components/SectionHead/SectionHead.kt

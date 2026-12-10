@@ -1,1 +1,1 @@
-../../../../../../../../../../systems/design/components/SpacesRoom/SpacesRoomCard.kt
+../../../../../../../../systems/design/components/SpacesRoom/SpacesRoomCard.kt

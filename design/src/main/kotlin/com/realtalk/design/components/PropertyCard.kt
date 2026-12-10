@@ -1,1 +1,1 @@
-../../../../../../../../../../systems/design/components/PropertyCard/PropertyCard.kt
+../../../../../../../../systems/design/components/PropertyCard/PropertyCard.kt

@@ -1,1 +1,1 @@
-../../../../../../../../../../systems/design/components/NewsFeed/NewsFeed.kt
+../../../../../../../../systems/design/components/NewsFeed/NewsFeed.kt

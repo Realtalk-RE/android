@@ -1,9 +1,19 @@
 # RealTalk Android
 
 - `:app` is the phone app (`com.realtalkrealestate.app`, Android 8+).
-- `:design` is the Android side of `systems/design`; its Kotlin files are symlinks.
+- `:design` is the Android side of the design system; its Kotlin files are symlinks into the
+  `systems/design` submodule (`Realtalk-RE/design`).
 
-Build and test from `apps/android`, with JDK 17 or newer and an Android SDK:
+Clone with submodules:
+
+```bash
+git clone --recurse-submodules https://github.com/Realtalk-RE/android.git COET/Projects/RealTalk/apps/android
+```
+
+The app builds against COET's map library through `../../../../Libraries/COETMap/android/coetmap`,
+so keep the repo at `COET/Projects/RealTalk/apps/android` beside `COET/Libraries/COETMap`.
+
+Build and test from the repo root, with JDK 17 or newer and an Android SDK:
 
 ```bash
 ./gradlew :app:assembleDebug :app:testDebugUnitTest

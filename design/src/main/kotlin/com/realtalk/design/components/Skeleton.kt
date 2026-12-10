@@ -1,1 +1,1 @@
-../../../../../../../../../../systems/design/components/Skeleton/Skeleton.kt
+../../../../../../../../systems/design/components/Skeleton/Skeleton.kt

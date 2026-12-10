@@ -1,1 +1,1 @@
-../../../../../../../../../../systems/design/components/Card/Card.kt
+../../../../../../../../systems/design/components/Card/Card.kt

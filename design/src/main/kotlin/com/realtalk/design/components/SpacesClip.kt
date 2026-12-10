@@ -1,1 +1,1 @@
-../../../../../../../../../../systems/design/components/SpacesRoom/SpacesClip.kt
+../../../../../../../../systems/design/components/SpacesRoom/SpacesClip.kt

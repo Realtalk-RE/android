@@ -1,1 +1,1 @@
-../../../../../../../../../../systems/design/components/AvatarPicker/AvatarPicker.kt
+../../../../../../../../systems/design/components/AvatarPicker/AvatarPicker.kt

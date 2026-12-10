@@ -1,1 +1,1 @@
-../../../../../../../../../../systems/design/components/SpacesRoom/SpacesPerson.kt
+../../../../../../../../systems/design/components/SpacesRoom/SpacesPerson.kt

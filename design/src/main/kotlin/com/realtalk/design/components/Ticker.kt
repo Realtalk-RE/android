@@ -1,1 +1,1 @@
-../../../../../../../../../../systems/design/components/Ticker/Ticker.kt
+../../../../../../../../systems/design/components/Ticker/Ticker.kt

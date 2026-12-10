@@ -1,1 +1,1 @@
-../../../../../../../../../../systems/design/components/Icon/Icon.kt
+../../../../../../../../systems/design/components/Icon/Icon.kt

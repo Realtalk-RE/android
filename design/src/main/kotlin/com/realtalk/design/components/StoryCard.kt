@@ -1,1 +1,1 @@
-../../../../../../../../../../systems/design/components/StoryCard/StoryCard.kt
+../../../../../../../../systems/design/components/StoryCard/StoryCard.kt

@@ -1,1 +1,1 @@
-../../../../../../../../../../systems/design/components/SegmentedControl/SegmentedControl.kt
+../../../../../../../../systems/design/components/SegmentedControl/SegmentedControl.kt

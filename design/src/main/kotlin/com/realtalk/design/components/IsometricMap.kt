@@ -1,1 +1,1 @@
-../../../../../../../../../../systems/design/components/MapComparison/IsometricMap.kt
+../../../../../../../../systems/design/components/MapComparison/IsometricMap.kt

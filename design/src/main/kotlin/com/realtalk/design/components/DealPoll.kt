@@ -1,1 +1,1 @@
-../../../../../../../../../../systems/design/components/DealPoll/DealPoll.kt
+../../../../../../../../systems/design/components/DealPoll/DealPoll.kt

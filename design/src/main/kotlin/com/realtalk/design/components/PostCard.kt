@@ -1,1 +1,1 @@
-../../../../../../../../../../systems/design/components/PostCard/PostCard.kt
+../../../../../../../../systems/design/components/PostCard/PostCard.kt

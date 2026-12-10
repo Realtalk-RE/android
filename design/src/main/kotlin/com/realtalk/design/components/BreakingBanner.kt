@@ -1,1 +1,1 @@
-../../../../../../../../../../systems/design/components/BreakingBanner/BreakingBanner.kt
+../../../../../../../../systems/design/components/BreakingBanner/BreakingBanner.kt

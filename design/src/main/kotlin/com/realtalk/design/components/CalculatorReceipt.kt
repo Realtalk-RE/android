@@ -1,1 +1,1 @@
-../../../../../../../../../../systems/design/components/Calculator/CalculatorReceipt.kt
+../../../../../../../../systems/design/components/Calculator/CalculatorReceipt.kt

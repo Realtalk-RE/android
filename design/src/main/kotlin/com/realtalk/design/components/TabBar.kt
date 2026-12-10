@@ -1,1 +1,1 @@
-../../../../../../../../../../systems/design/components/TabBar/TabBar.kt
+../../../../../../../../systems/design/components/TabBar/TabBar.kt

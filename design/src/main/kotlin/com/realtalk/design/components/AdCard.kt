@@ -1,1 +1,1 @@
-../../../../../../../../../../systems/design/components/AdCard/AdCard.kt
+../../../../../../../../systems/design/components/AdCard/AdCard.kt

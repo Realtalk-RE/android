@@ -1,1 +1,1 @@
-../../../../../../../../../../systems/design/components/ArticleReader/ArticleReader.kt
+../../../../../../../../systems/design/components/ArticleReader/ArticleReader.kt

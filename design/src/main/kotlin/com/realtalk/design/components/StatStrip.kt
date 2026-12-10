@@ -1,1 +1,1 @@
-../../../../../../../../../../systems/design/components/StatStrip/StatStrip.kt
+../../../../../../../../systems/design/components/StatStrip/StatStrip.kt

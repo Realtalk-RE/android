@@ -1,1 +1,1 @@
-../../../../../../../../../../systems/design/components/LiveIndicator/LiveIndicator.kt
+../../../../../../../../systems/design/components/LiveIndicator/LiveIndicator.kt

@@ -1,1 +1,1 @@
-../../../../../../../../../../systems/design/components/StoryRow/StoryRow.kt
+../../../../../../../../systems/design/components/StoryRow/StoryRow.kt

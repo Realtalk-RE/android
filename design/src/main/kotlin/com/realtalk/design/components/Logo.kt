@@ -1,1 +1,1 @@
-../../../../../../../../../../systems/design/components/Logo/Logo.kt
+../../../../../../../../systems/design/components/Logo/Logo.kt

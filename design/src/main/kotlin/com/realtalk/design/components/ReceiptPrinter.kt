@@ -1,1 +1,1 @@
-../../../../../../../../../../systems/design/components/ReceiptPrinter/ReceiptPrinter.kt
+../../../../../../../../systems/design/components/ReceiptPrinter/ReceiptPrinter.kt

@@ -1,1 +1,1 @@
-../../../../../../../../../../systems/design/components/FeedColumn/FeedColumn.kt
+../../../../../../../../systems/design/components/FeedColumn/FeedColumn.kt

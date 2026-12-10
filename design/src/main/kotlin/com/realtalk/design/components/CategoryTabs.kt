@@ -1,1 +1,1 @@
-../../../../../../../../../../systems/design/components/CategoryTabs/CategoryTabs.kt
+../../../../../../../../systems/design/components/CategoryTabs/CategoryTabs.kt
