@@ -35,6 +35,8 @@ fun RealTalkApp(news: NewsViewModel = viewModel()) {
         } else {
             if (tab == AppTab.Today) {
                 NewsScreen(news, newsScroll, onOpen = { openId = it.id })
+            } else if (tab == AppTab.Menu) {
+                MenuScreen(onOpenTab = { tab = it })
             } else {
                 WebOnlyScreen(tab)
             }

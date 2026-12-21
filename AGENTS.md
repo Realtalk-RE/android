@@ -24,4 +24,4 @@ Clone with `--recurse-submodules`. Run `./gradlew :app:assembleDebug :app:testDe
 
 ## News
 
-News reads the public feed at `https://www.realtalkrealestate.com/api/v1/articles`. Podcasts, Analyze, Map and You link to the website until their screens are built. Article pictures arrive with `api.realtalkrealestate.com` links, which do not load, so the app points them at the website host.
+News reads the public feed at `https://www.realtalkrealestate.com/api/v1/articles`. Podcasts, Analyze, Map and You link to the website until their screens are built. Menu shows every section as a tile: Feed, Calculators, Map and Podcasts switch to their tab, and the rest open the website. Article pictures arrive with `api.realtalkrealestate.com` links, which do not load, so the app points them at the website host.

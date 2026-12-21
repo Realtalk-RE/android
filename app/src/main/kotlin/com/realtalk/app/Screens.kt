@@ -29,7 +29,7 @@ import com.realtalk.design.components.RTSkeletonKind
 import com.realtalk.design.components.RTStoryCard
 import com.realtalk.design.tokens.RTType
 
-private val TabBarClearance = 104.dp
+internal val TabBarClearance = 104.dp
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -117,7 +117,7 @@ fun WebOnlyScreen(tab: AppTab) {
 }
 
 @Composable
-private fun ScreenTitle(title: String) {
+internal fun ScreenTitle(title: String) {
     Text(
         title,
         style = RTType.display,
