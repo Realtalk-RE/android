@@ -4,13 +4,13 @@ Jetpack Compose phone app. The hub `AGENTS.md` (`../../AGENTS.md` from this repo
 
 ## Layout
 
-- `:app` (`app/`) is the phone app.
+- `:app` (`app/`) is the phone app (`com.realtalkrealestate.app`, Android 8+).
 - `:design` (`design/`) is the Compose design module. Every Kotlin file under `design/src/main/kotlin/com/realtalk/design/` is a symlink into the `systems/design` submodule (`Realtalk-RE/design`). Change a component in the design repo, then bump the submodule; never edit through the symlinks here.
-- `:coetmap` is COET's map library, built from source at the path `settings.gradle.kts` names and `README.md` explains.
+- `:coetmap` is COET's map library, built from source at `../../../../Libraries/COETMap/android/coetmap`, which `settings.gradle.kts` names, so keep this repo at `COET/Projects/RealTalk/apps/android` beside `COET/Libraries/COETMap`.
 
 ## Tokens
 
-`systems/design/tokens/android/Tokens.kt` is the only definition of the tokens. Use `RTColorLight.*` and `RTColorDark.*`, `RTType.*`, `RTRadius.*`, `RTElevation.*` and `RTState.*`. Never write `Color(0x...)`, a custom `FontFamily(...)`, a literal `RoundedCornerShape(...)` or a literal `.shadow(...dp)`. `systems/design/README.md` lists the components.
+`systems/design/tokens/android/Tokens.kt` is the only definition of the tokens. Use `RTColorLight.*` and `RTColorDark.*`, `RTType.*`, `RTRadius.*`, `RTElevation.*` and `RTState.*`. Never write `Color(0x...)`, a custom `FontFamily(...)`, a literal `RoundedCornerShape(...)` or a literal `.shadow(...dp)`. `systems/design/components/` holds the components.
 
 A shared component that does not exist yet is added to the design repo as a `.svelte`, `.swift` and `.kt` triplet, then imported here.
 
@@ -20,4 +20,8 @@ A shared component that does not exist yet is added to the design repo as a `.sv
 
 ## Build
 
-Run `./gradlew :app:assembleDebug :app:testDebugUnitTest` before calling work done. `README.md` lists what it needs. There is no automated release.
+Clone with `--recurse-submodules`. Run `./gradlew :app:assembleDebug :app:testDebugUnitTest` from the repo root before calling work done, with JDK 17 or newer and an Android SDK. There is no automated release.
+
+## News
+
+News reads the public feed at `https://www.realtalkrealestate.com/api/v1/articles`. Podcasts, Analyze, Map and You link to the website until their screens are built. Article pictures arrive with `api.realtalkrealestate.com` links, which do not load, so the app points them at the website host.
