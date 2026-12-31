@@ -18,6 +18,6 @@ rootProject.name = "realtalk-android"
 include(":app")
 include(":design")
 
-// COET's shared map library (~/COET/Libraries/COETMap), built from source with the app.
+val coetSharedMapLibrarySource = file("../../../../Libraries/COETMap/android/coetmap")
 include(":coetmap")
-project(":coetmap").projectDir = file("../../../../Libraries/COETMap/android/coetmap")
+project(":coetmap").projectDir = coetSharedMapLibrarySource
